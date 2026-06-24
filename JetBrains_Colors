@@ -1,5 +1,6 @@
 Цвета берутся из Cursor
 
+JetBrains -> Version Control -> File Status Colors
 Untracked/Unknown - #8AC6D5
 Modified - #F7BA69
 Deleted - #E34671
